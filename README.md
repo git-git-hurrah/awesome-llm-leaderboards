@@ -84,6 +84,7 @@ A curated list of leaderboards for evaluating Large Language Models (LLMs), orga
 | Leaderboard | Description | Update Frequency |
 |-------------|-------------|------------------|
 | [Occiglot Euro LLM](https://huggingface.co/spaces/occiglot/euro-llm-leaderboard) | European language performance | Monthly |
+| [Polish LLMs on RTX 5090](https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/) | 150 open-weight models ranked on 20 Polish-language tasks, with local inference speed per quantization | Per release |
 | [Open ASR](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard) | Speech recognition accuracy | Monthly |
 
 <br>
