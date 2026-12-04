@@ -41,6 +41,7 @@ A curated list of leaderboards for evaluating Large Language Models (LLMs), orga
 | [LMSYS Chatbot Arena](https://chat.lmsys.org) | Human-based evaluation with Elo ratings | Weekly |
 | [AlpacaEval](https://tatsu-lab.github.io/alpaca_eval) | Instruction following capability vs GPT-4 | Continuous |
 | [EQ-Bench](https://eqbench.com) | Emotional intelligence and social dynamics | Quarterly |
+| [StudyArena](https://studyarena.com) | Human preference rankings from blind comparisons of answers to study questions | Daily |
 
 <br>
 
