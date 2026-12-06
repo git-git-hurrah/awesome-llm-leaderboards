@@ -64,6 +64,7 @@ A curated list of leaderboards for evaluating Large Language Models (LLMs), orga
 | [Trustbit LLM](https://trustbit.tech/llm-benchmarks) | Business applications and CRM. (You need to scroll down link for each month) | Monthly |
 | [SEAL](https://scale.com/leaderboard) | Safety and alignment evaluation | Monthly |
 | [SecLens](https://github.com/mattersec-labs/seclens) | Security vulnerability detection using 406 real CVE tasks across 5 role-specific leaderboards ([paper](https://arxiv.org/abs/2604.01637)) | Monthly |
+| [Procurement Bench](https://procurementlab.org/en/models/) | Procurement work: 9 models on 12 long buyer tasks in contract management, negotiation and tenders, ranked on tasks fully right, with cost and time per task | Per version |
 
 <br>
 
