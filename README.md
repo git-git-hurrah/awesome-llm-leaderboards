@@ -107,6 +107,7 @@ A curated list of leaderboards for evaluating Large Language Models (LLMs), orga
 |-------------|-------------|------------------|
 | [LLM-Perf](https://huggingface.co/spaces/optimum/llm-perf-leaderboard) | Hardware performance metrics | Weekly |
 | [Artificial Analysis Performance](https://huggingface.co/spaces/ArtificialAnalysis/LLM-Performance-Leaderboard) | Latency, throughput, and cost metrics across different providers | Daily |
+| [AIVerso AI API Price Index](https://aiverso.net/compare/ai-api-price-index) | API prices of 30+ leading LLMs per 1M tokens with blended price, context window and Artificial Analysis Intelligence Index side by side, plus a monthly cost calculator and a free CSV | Monthly |
 
 <br>
 
