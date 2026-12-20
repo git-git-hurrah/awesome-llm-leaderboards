@@ -32,6 +32,7 @@ A curated list of leaderboards for evaluating Large Language Models (LLMs), orga
 | [MMLU by Task](https://huggingface.co/spaces/CoreyMorris/MMLU-by-task-Leaderboard) | Detailed MMLU performance breakdown by subject | Monthly |
 | [Olympic Arena](https://gair-nlp.github.io/OlympicArena/) | Comprehensive evaluation across disciplines | Monthly |
 | [Highworth AI](https://highworth.ai/) | Community "worth it" scores for 60+ AI models, aggregated from verified user reviews on Hacker News, Reddit, V2EX and Bilibili | Weekly |
+| [AI Model Comparison](https://aimodelcomparison.net/benchmarks) | Independent benchmark guide and model comparison covering MMLU-Pro, GPQA, SWE-bench, LMArena, and verified API token pricing | Monthly |
 
 <br>
 
