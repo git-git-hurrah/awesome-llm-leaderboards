@@ -116,6 +116,7 @@ A curated list of leaderboards for evaluating Large Language Models (LLMs), orga
 |-------------|-------------|------------------|
 | [X-WebArena-Leaderboard](https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/edit?gid=2044883967#gid=2044883967) | Agents Web navigation and interaction evaluation | Monthly |
 | [ITSMBench](https://www.atomicwork.com/itsm-bench) | IT service-management agents on 89 tickets in mock ServiceNow, Okta, Slack and Google Workspace environments, checked by hidden verifiers ([GitHub](https://github.com/new-measure/ITSMBench)) | On new model releases |
+| [airbench](https://airbench.ai/leaderboard) | AI agents as people run them (model + harness, hosted or local), scored pass or fail on vision, code, computer-use and security tasks, with harness, GPU and quantization recorded per run | Continuous |
 
 <br>
 
